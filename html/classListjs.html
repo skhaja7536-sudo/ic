@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .highlight {
+            color: goldenrod;
+            background-color: blueviolet;
+            /* font: italic;
+            font-size: large; */
+        }
+    </style>
+</head>
+<body>
+    <h2 id="text"> hello world</h2>
+    <button onclick="add_highlight()">add highlight</button>
+    
+
+    <button onclick="remove_highlight()">remove highlight</button>
+
+
+    <button onclick="toggle_highlight()">toggle highlight</button>
+
+
+    <button onclick="check_highlight()">check highlight</button>
+    <script>
+        let text = document.getElementById("text");
+
+    function add_highlight(){
+        text.classList.add("highlight");
+    }
+
+    function remove_highlight(){
+        text.classList.remove("highlight");
+    }
+
+    function toggle_highlight(){
+        text.classList.toggle("highlight");
+    }
+
+    function check_highlight(){
+        if(text.classList.contains("highlight")){
+            alert("the changes applied");
+        } else {
+            alert("changes are not applied");
+        }
+    }
+    </script>
+   </body>
+</html>

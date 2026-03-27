@@ -1,0 +1,22 @@
+nav{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: bisque;
+    color:rgb(52, 50, 47);
+    position: relative;
+
+}
+ 
+ul{
+    background-color: rgb(69, 69, 75);
+    color:aliceblue;
+    flex-direction: column;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    position: absolute;
+    right: 10px;
+    bottom
+
+}

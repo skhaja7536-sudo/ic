@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Interactive Greeting</title>
+    <!-- Modern Font Family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/greeting.css">
+</head>
+
+<body>
+    <!-- Interactive Background Canvas -->
+    <canvas id="backgroundCanvas"></canvas>
+
+    <main class="container">
+        <!-- Glassmorphism Card -->
+        <div class="glass-card" id="greetingCard">
+            <!-- Decorative glows for aesthetic depth -->
+            <div class="glow-blob"></div>
+
+            <h1 id="mainTitle">Hello!</h1>
+            <p id="subText">Please tell us your name to continue your interactive experience.</p>
+            <p id="quoteText" style="display: none;"></p>
+
+            <form id="nameForm">
+                <div class="input-group">
+                    <input type="text" id="nameInput" required autocomplete="off" placeholder="Your Name"
+                        maxlength="30">
+                    <label for="nameInput">Name</label>
+                </div>
+                <button type="submit" class="btn">
+                    <span>Confirm</span>
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Interactive script -->
+    <script src="../js/greeting.js"></script>
+</body>
+
+</html>

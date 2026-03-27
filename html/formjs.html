@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form events</title>
+    <style>
+        div{
+            padding:30px;
+            border:5px solid green;
+
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <div><label for="in">input:
+            <input id="in" type="text" placeholder="enter text" name="username" id="input">
+        </label> <br><br>
+        <button type="submit">submit</button></div>
+    </form>
+    <script>
+        document.querySelector("form").addEventListener("submit", ()=>{
+            alert("form submitted sucessfully.");
+        })
+
+        const value = document.getElementById("input");
+        value.addEventListener("change",(e)=>{
+            console.log(`value changed to: ${e.target.value}`);
+        });
+    </script>
+</body>
+</html>

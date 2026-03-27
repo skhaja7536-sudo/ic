@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attributes methods</title>
+</head>
+<body>
+    <a href="https://www.kodnest.com" id="link">Go to kodnest</a>
+    <img src="/images/milkyway.png" id="image" alt="milkyway image">
+    <script>
+        a = document.getElementById("link")
+        link.setAttribute("href", "https://www.instagram.com");
+        link.innerText = "Go to insta"; 
+        link.removeAttribute("href");
+        let url = link.getAttribute("href");
+        alert(url)
+
+        
+        document.getElementById("image");
+        image.setAttribute("src","/media/skullhat.jpg"); //setting the attriubte of src to new one
+        image.removeAttribute("src");  //removing the src attribute
+        b = image.getAttribute("src")
+        alert(b)
+    </script>
+
+</body>
+</html>

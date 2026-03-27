@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+           background: url(/media/skullhat.jpg);
+        }
+        .container {
+
+            width: 200px;
+            height: 200px;
+            padding: 30px;
+            position: relative;
+            border: 3px solid rgb(9, 0, 0);
+            border-radius: 10px;
+            transform: translate(1.5px, 1.5px);
+            box-shadow: 10px 10px 15px grey;
+        }
+
+        .b1{
+            position: absolute;
+            background-color: cadetblue;
+            z-index: 3;
+            top:20px;
+            right:20px;
+            width:100px;
+            height: 100px;
+            border:5px groove cadetblue;
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px grey;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+
+        
+        .b2{
+            position: absolute;
+            background-color: rgb(192, 50, 235);
+            z-index: 2;
+            top:30px;
+            right:30px;
+            width:100px;
+            height: 100px;
+            border:5px groove cadetblue;
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px rgb(223, 178, 178);
+
+        }
+
+        
+        .b3{
+            position: absolute;
+            background-color: rgb(196, 141, 13);
+            z-index: 1;
+            top:40px;
+            right:40px;
+            width:100px;
+            height: 100px;
+            border:5px groove cadetblue;
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px rgb(205, 117, 117);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="b1">box 1</div>
+        <div class="b2">box 2</div>
+        <div class="b3">box 3</div>
+    </div>
+</body>
+</html>

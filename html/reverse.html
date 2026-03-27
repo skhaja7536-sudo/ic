@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+</head>
+<body>
+    
+    <script>
+        let a = "luffy";
+        let b= "";
+        function reverse() {
+            for(let i = a.length - 1; i>=0; i--){
+                b += a.charAt(i); 
+                
+            }
+            console.log(b);
+           return b;
+        }
+        reverse();
+        function palindrome() {
+            let c = "lol";
+            let d = "";
+            for(let j =c.length -1; j>=0; j--) {
+                d += c.charAt(j);
+            }
+            if(c == d){
+                console.log("is palindrome");
+            } else {
+                console.log("is not a palindrome");
+            }
+            console.log(c);
+            console.log(d);
+        }
+        palindrome();
+
+        /*function vowels() {
+            let a = "kodnest";
+            let vowels=0;
+            let consonants =0;
+            for(let k=0; k<a.length-1; k++){
+                let b = lowerCase[k];
+                if(b >= 'a' && b<='z') {
+                    if(b=='a' ||b=='e'|| b=='i' || b=='o' || b=='u'){
+                        console.log("vowels");
+                        vowels++;
+                    } else {
+                        console.log("consonants");
+                        consonants++;
+                    }
+                }
+            }
+        }
+        vowels();*/
+      
+         function cube(num) {
+            let res = num * num *num;
+            console.log(res);
+         }  
+          cube(5);
+// function epression
+          const square = function(a) {
+            let s = a*a;
+            console.log(s);
+          }
+          square(10);
+          square(9);
+// arrow function
+          const cube1 = (a) => console.log(a*a*a);
+          cube1(3);
+        // iiff  
+          (function(a) {
+          console.log(a*a*a);
+          }) (2);
+
+          function simpleInterset(p, t, r) {
+            let ptr = p * t * r / 100;
+            console.log(ptr);
+          }
+          simpleInterset( 1000, 10, 5);
+
+          let si = function(p, t, r) {
+            let b = p*t*r/100;
+            console.log(b);
+          }
+          si(5000, 50,100);
+
+          let mm = (p,t,r) => console.log((p* t* r )/ 100);
+
+          mm(10000, 10, 5);
+
+    </script>
+</body>
+</html>

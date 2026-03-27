@@ -1,0 +1,4 @@
+class atm {
+    function withdrawal(){}
+    
+}

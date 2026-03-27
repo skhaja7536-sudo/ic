@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Captcha Form:</h1>
+    <form>
+      <br>
+      <br>
+      <fieldset>
+         <legend>Personal details:</legend>
+    <!----captcha here-->
+    <label for="captcha" >Enter Captcha:  <span style="color:crimson">*</span>        </label>
+    <input type="text" id="captcha" name="captcha" value="capt" placeholder="enter your captcha here" title="enter your in 30 secs" required>
+    <br><br>
+
+
+    <!---user name here-->
+    <label for="usernames" >Enter Username:</label>
+    <input type="text" id="usernames" name="  name"  placeholder="enter your username!"  value="username">
+    <br>
+    <br>
+
+ 
+    <!----date of birth-->
+    <label> Enter your D-O-B:
+        <input type="date"  placeholder="enter birth-date" name="D-o-b">
+    </label>
+    <br><br>
+
+
+    <!---password here-->
+    <label> Enter password:
+        <input type="password" name="pasword" placeholder="enter your passsword" value="pass" >
+    </label>
+    <br><br>
+
+
+   
+    <!----phone number-->
+    <label>Enter mobile-no:
+        <input type="number" max="10" placeholder="enter phone number">
+    </label>
+    <br><br>
+
+<!-- g mail id-->
+ <label>Enter Email-Id:
+    <input type="email" name="mail" placeholder="enter your email">
+ </label>
+ <br><br>
+
+</fieldset>
+
+ <!---- "Name" attribute is used to give the  "value" attribute  to server-->
+ 
+
+<br><br>
+<fieldset>
+   <legend>General details</legend>
+<!---gender----     -- we use same name here gender bcoz it makes us to choose one option in both male and female-->
+ <label>Gender:
+    <input type="radio" name="gender" value="M"> M
+    <input type="radio" name="gender" value="F" > F
+ </label>
+ <br><br>
+
+
+ <!---Age-------we use min and max to make user input numbers between given range-->
+ <label>Age:
+    <input type="number" min="1" max="100" placeholder="enter your age" name="age">
+ </label>
+ <br><br>
+
+
+
+
+ <!----check in time-->
+ <label>Check in : 
+    <input type="time" name="check" >
+ </label>
+<br><br>
+
+
+<!-- check boxes -->
+ <label> Skills u know:
+    <input type="checkbox" name="opt" value="HTML">HTML
+    <input type="checkbox" name="opt1" value="CSS">CSS
+    <input type="checkbox" name="opt2" value="JAVASCRIPT">JS
+    <input type="checkbox" name="opt2" value="Python">Python
+    <input type="checkbox" name="opt2" value="JAVA">Java
+ </label>
+ <br><br>
+
+
+ <label> Rate your skills:
+   <input type="range" name="skills" value="1" min="1" max="10" >
+ </label>
+<br><br>
+<!---
+<label>
+ <input type="search" length="100px" placeholder="seach anything here">
+<label></label>
+---->
+
+
+
+<label >portfolio :
+   <input type="url" placeholder="your website link" name="weblink" value="link">
+</label>
+<br><br>
+ <!----buttons -->
+
+
+ <!---file tag  -->
+
+ <label>Upload your resume:
+   <input type="file" accept=".pdf">
+ </label>
+ <br>
+ <br> 
+</fieldset>
+<br><br>
+<label for="fruit">
+<select id="fruit" name="fruits:">
+   <option value="apples" >Apples</option>
+   <option value="banana">Banana</option>
+   <option value="mango">Mango</option>
+ </select>
+</label>
+<br><br>
+
+<!--text area tag -->
+
+<label>Feed back:
+   <textarea rows="10" columns="100" placeholder="feedback here"></textarea>
+   </label>
+
+
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+    <button name=" submit" value=" submit">Submit</button>
+     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+    <button type="reset">Cancel</button>
+    <br><br>
+   
+    </form>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

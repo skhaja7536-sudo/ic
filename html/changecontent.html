@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>change text</title>
+</head>
+<body>
+    <h1>welcome</h1>
+    <p>hello all</p>
+    <p>thank you</p>
+
+    <script>
+        document.querySelector("h1").innerHTML = "<span style ='color: blueviolet'><i> welcome buddy</i></span>"
+        document.getElementsByTagName("p")[0].innerText = " evad ra unga nuvu" 
+        document.getElementsByTagName("p")[1].textContent = "intha talanted ga unnav"
+        let para =  document.querySelectorAll("p")
+        for(let i =0; i< para.length; i++) {
+            para[i].style.color ="green";
+            para[i].style.background = "paleyellow";
+            para[i].style.fontsize = "50px"; 
+        }
+
+    </script>
+</body>
+</html>

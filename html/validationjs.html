@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            border:5px solid grey;
+            padding:30px;
+            margin:1px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Registration Form:</h1>
+    <form action="">
+        <label for="name">User name:
+           <input type="text" id="name" name="username" placeholder="enter text" oninput="toUpperCase()">
+        </label>
+        <br><br>
+
+         <label for="email">Email :</label>
+        <input type="email" name="email" id="email" placeholder="enter email">
+<br><br>
+        <label for="pass">password:</label>
+        <input type="password" id="pass" name="password" placeholder="enter password">
+
+       <br><br>
+
+        <label for="phone">phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="enter phone">
+        <br><br>
+    <button type="submit">submit</button>
+    <button type="reset">reset</button>
+    </div>
+</form>
+    <script>
+        function toUpperCase(){
+            const name = document.getElementById("name");
+            name.value = name.value.toUpperCase();
+        }
+
+       a = document.querySelector("form");
+       a.addEventListener("submit",(e) => {
+       e.preventDefault();
+
+       let username = getElementById("name");
+       let regex = /^[A-Za-z.-]$/
+       if(username === " "){
+        alert("inputs cannot be blank")
+       } else if(username.length() === 2){
+        alert("minimum of 3 characters");
+       } else if(username.length > 100) {
+        alert("maximum of 100 characters")
+       } else if( regex.test(username)){
+        alert("not valid");
+       } else {
+        alert("valid");
+       }
+    });
+
+    a.addEventListener("submit", (event) => {
+        event.preventDefault();
+    let email = document.getElementById("email");
+    let regex = /^[A-Za-z0-9._]+@[a-zA-z]\.[a-zA-Z]{2,}$/;
+    if(email === ""){
+        alert("email conanot be empty");
+    } else if(!regex.test(email)){
+        alert("email is not in valid format");
+    } else {
+        alert("valid");
+    }
+    });
+
+
+    a.addEventListener("submit", (event) => {
+        event.preventDefault();
+        let phone = document.getElementById("phone");
+
+        let regex =/^[0-9]{10,}$/;
+        
+        if(phone === ""){ 
+            alert("phone number cannot be empty.")
+        } else if(phone.length() > 10) {
+            alert("cannot be empty."); 
+        } else if(phone.length() < 10) {
+            alert("phone numbers cannot have more than 10 numbers.");
+        } else {
+            alert("valid phone number.")
+        }
+    })
+     </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Username Validation</title>
+
+</head>
+
+<body>
+
+  <form>
+
+    <!-- Not empty,Between 3–15 characters,Only letters, numbers, underscores -->
+
+    <label>Username:</label>
+
+    <input type="text" id="username">
+
+    <br><br>
+
+    <!-- letters, numbers, ., _, - before @,valid domain name after @,a dot + at least 2 letters (e.g., .com, .in) -->
+
+    <label for="email">Email:</label>
+
+  <input type="email" id="email" name="email" required>
+
+  <br><br>
+
+  <!--  -->
+
+  <label for="password">Password:</label>
+
+  <input type="password" id="password" name="password">
+
+  <br>
+
+  <br>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+
+
+  <script>
+
+    f = document.querySelector("form");
+
+    f.addEventListener('submit' ,(event)=>{
+
+        event.preventDefault();
+
+        let username = document.getElementById("username").value.trim();
+
+      // regex: only letters, numbers, underscores
+
+      let regex = /^[a-zA-Z0-9_]+$/;
+
+
+
+      if (username === "") {
+
+        alert("Username is required!");
+
+      } else if (username.length < 3) {
+
+        alert("Username must be at least 3 characters!");
+
+      } else if (username.length > 15) {
+
+        alert("Username must not exceed 15 characters!");
+
+      } else if (!regex.test(username)) {
+
+        alert("Only letters, numbers, and underscores allowed!");
+
+      } else { 
+
+        alert("Valid Name");
+
+        }
+
+
+
+        const email = document.getElementById("email").value.trim();
+
+        const emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+
+
+        if (!emailPattern.test(email)) {
+
+            alert(" Please enter a valid email address.");
+
+        }
+
+        else{
+
+        alert("Valid email!");
+
+        }
+
+
+
+        const password = document.getElementById("password").value;
+
+        // At least one letter/At least one digit/At least one special character from @$!%*?&/Minimum length 8
+
+        ///^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/
+
+
+
+        const passwordPattern = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+
+  
+
+        if (!passwordPattern.test(password)) {
+
+        alert("Password must be at least 8 characters long and include at least one letter and one number.");
+
+        }
+
+        alert("Password is valid!");
+
+
+
+        alert("Form submitted");
+
+    });
+
+    
+
+  </script>
+
+</body>
+</html>

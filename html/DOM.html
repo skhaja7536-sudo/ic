@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height:1000vh;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="text" placeholder="enter text">
+    <script>
+        const a = document.getElementById("type")
+        a.addEventListener("keydown",(event)=>{
+            console.log(`key pressed {keydown} ${event.key}`)
+        })
+
+        document.addEventListener("DOMContentLoaded", () =>{
+            alert("content loaded sucessfully");
+        })
+
+        window.addEventListener("resize", () => {
+            alert("Window cannot be resized");
+        })
+
+        window.addEventListener('scroll', () => {
+            console.log("user scrolling");
+        });
+    </script>
+</body>
+</html>

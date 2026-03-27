@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // functions without parameters but with return value
+        function square() {
+            let num = 5;
+            const s = num * num;
+            console.log(`square of ${num} is ${s}`);
+            return s;
+        }
+
+
+        function add() {
+            let a = 10;
+            let b =20;
+            let addition = a + b;
+            console.log(`sum of ${a} and ${b} is ${addition}`);
+        }
+         add();
+        // function with parameters ith return value
+        function square( a) {
+            let num = a;
+            const s = num * num;
+            console.log(`square of ${num} is ${s}`);
+            return s;
+        }
+        square(3);
+
+//     with parameter withput return value
+        function square2(num) {
+            const s = num * num;
+             console.log(`square of ${num} is ${s}`);
+        }
+        square2(10);
+
+//  with parameter without return values
+        function square3(num) {
+            const s = num * num;
+            console.log(`square of ${num} is ${s}`);
+        }
+
+        square3(5);
+       
+        // with parameter with return values
+        function greet(a , b) {
+            console.log(a+b);
+             return a + b; 
+        }
+        greet("goodmorning", "luffy");
+
+        // without parameter with return values 
+        function greet1() {
+            let a = "good morning";
+            let b = "khaja";
+            console.log(a+b);
+            return a + b;
+        }
+        greet1();
+
+        // with parameter without return value
+
+        function greet3(a, b){
+             let c = a+b;
+             console.log(c);
+        }
+        greet3("good morning " , " khaja");
+
+    </script>
+    
+</body>
+</html>

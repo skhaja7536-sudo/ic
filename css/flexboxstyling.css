@@ -1,0 +1,29 @@
+.container {
+background-color:aquamarine;
+display: flex; 
+height:155px;
+flex-direction: row;
+/* align-items: baseline; */
+flex-wrap: wrap;
+align-content:space-evenly;
+    gap:5px 10px;
+}
+
+.container div {
+    background-color: red;
+    width: 100px;
+    height: 10px;
+    margin:10px;
+    padding:50px;
+    text-align:center;
+}
+ .container {
+            color:rgb(250, 249, 249);
+            background-color: rgb(228, 188, 228);
+            box-sizing: border-box;
+        }
+.meme {
+        color:cadetblue;
+       background-color:rgb(49, 83, 147);
+        box-sizing: content-box;
+        }
